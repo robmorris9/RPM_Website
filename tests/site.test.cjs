@@ -29,3 +29,16 @@ test('contact refinements remain accessible without raster company logos', () =>
  assert.equal((html.match(/class="link-arrow link-arrow-download" aria-hidden="true"/g) || []).length, 2);
  assert.doesNotMatch(html, /class="file-type"|<image\b/);
 });
+
+test('both pages reflect the current profile and personal section', () => {
+ const profile = JSON.parse(read('content/profile.json'));
+ for (const file of ['index.html', 'resume.html']) {
+  const html = read(file).toString();
+  assert.match(html, /id="beyond-banking"/);
+  assert.ok(html.includes(profile.focus.replaceAll("'", "&#39;")));
+  for (const job of profile.experience) assert.ok(html.includes(job.intro));
+  for (const item of profile.beyondBanking.explorations) assert.ok(html.includes(item.title));
+  assert.ok(html.includes(profile.beyondBanking.personal.replaceAll("'", "&#39;")));
+  assert.doesNotMatch(html, /Trained employees on agent-based workflows at Citi/);
+ }
+});
