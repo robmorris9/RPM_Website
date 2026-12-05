@@ -3,9 +3,8 @@
   "email": "robmorris9@gmail.com",
   "linkedinUrl": "https://www.linkedin.com/in/robert-p-morris/",
   "url": "https://robmorris.me/",
-  "headline": "Data & Business Analytics · Automation · Product Enablement · Risk Management",
-  "summary": "Redesigning banking workflows for the agent era. Local models, cloud machine learning, and 14+ years inside banks, all pointed at better ways to get work done.",
-  "capabilityHighlight": "Trained employees on agent-based workflows at Citi — Treasury Risk Solutions, 2024–2025.",
+  "headline": "Finance · Analytics · Automation · Product Enablement",
+  "summary": "I'm a banking professional with a builder's mindset. I've spent 14+ years working across financial markets, risk and analytics, finding better ways to make complex systems work.",
   "resumeFile": "Robert Perry Morris _ Resume.pdf",
   "metrics": {
     "exposure": "approximately $40M",
@@ -36,7 +35,8 @@
         "Automated monthly adverse-action notifications, reducing processing time from {adverseBefore} to {adverseAfter} and resolving audit findings through process redesign.",
         "Redesigned monthly asset-quality reporting using Python and a Google Cloud data mart, replacing multi-day manual preparation with scheduled reporting and direct delivery to leadership.",
         "Built Python-based Reg B monitoring workflows, reducing weekly analyst effort from {regBefore} to {regAfter} and surfacing exceptions daily."
-      ]
+      ],
+      "intro": "Redesigning how business banking portfolios are managed by connecting risk intelligence, technology and operational execution."
     },
     {
       "id": "citi",
@@ -77,12 +77,13 @@
             "Delivered {savings} in annual savings through migration to direct SWIFT messaging."
           ]
         }
-      ]
+      ],
+      "intro": "Thirteen years learning how a global financial institution works, from settling FX trades to balance sheet management and liquidity forecasting."
     }
   ],
   "capabilities": [
     {
-      "name": "Data & Technology",
+      "name": "Data, AI & Engineering",
       "items": [
         "Python",
         "SQL",
@@ -112,18 +113,20 @@
       ]
     },
     {
-      "name": "Product & Automation",
+      "name": "Product & Workflow Design",
       "items": [
         "Workflow Redesign",
         "Product Roadmaps",
         "UAT",
         "Process Automation",
         "Product Delivery",
-        "Data Products"
+        "Data Products",
+        "Agentic Workflows",
+        "Reusable Skills"
       ]
     },
     {
-      "name": "Leadership",
+      "name": "Leadership & Enablement",
       "items": [
         "Team Leadership",
         "Cross-Functional Delivery",
@@ -147,5 +150,26 @@
       "title": "Training & Enablement",
       "description": "Led 25+ workshops on productivity and technical skills."
     }
-  ]
+  ],
+  "location": "Buffalo, New York",
+  "focus": "Today, I'm exploring how embedding agents, reusable skills and intelligent automation into everyday workflows can fundamentally change the way organizations operate.",
+  "metaDescription": "Banking professional with 14+ years across finance, risk and analytics. Building better workflows with agents, reusable skills and automation.",
+  "beyondBanking": {
+    "intro": "I'm a naturally curious person who enjoys building things, experimenting with emerging technology and figuring out how systems work. That curiosity extends well beyond my professional life.",
+    "explorations": [
+      {
+        "title": "Agentic workflows",
+        "description": "Building agents and reusable skills that execute meaningful work rather than simply answer questions."
+      },
+      {
+        "title": "Personal computing",
+        "description": "Experimenting with local models, dedicated computing environments and personal automation."
+      },
+      {
+        "title": "The future of work",
+        "description": "Exploring what happens when the people who understand business problems can also build the solutions."
+      }
+    ],
+    "personal": "Outside of technology and banking, I'm at home in Buffalo with my husband and our Cardigan Welsh Corgi, Ander."
+  }
 }
