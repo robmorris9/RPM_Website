@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Robert Morris | Analytics, Automation &amp; the Agent Era</title>
-  <meta name="description" content="{{SUMMARY}}">
+  <title>Robert Morris | Finance, Analytics &amp; Workflow Automation</title>
+  <meta name="description" content="{{META_DESCRIPTION}}">
   <link rel="canonical" href="https://robmorris.me/">
   <meta name="theme-color" content="#252729">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Robert Morris | Analytics, Automation &amp; the Agent Era">
-  <meta property="og:description" content="{{SUMMARY}}">
+  <meta property="og:title" content="Robert Morris | Finance, Analytics &amp; Workflow Automation">
+  <meta property="og:description" content="{{META_DESCRIPTION}}">
   <meta property="og:url" content="https://robmorris.me/">
   <meta property="og:image" content="https://robmorris.me/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -18,8 +18,8 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:alt" content="Robert Morris. Data &amp; Business Analytics, Automation, Product Enablement, and Risk Management.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Robert Morris | Analytics, Automation &amp; the Agent Era">
-  <meta name="twitter:description" content="{{SUMMARY}}">
+  <meta name="twitter:title" content="Robert Morris | Finance, Analytics &amp; Workflow Automation">
+  <meta name="twitter:description" content="{{META_DESCRIPTION}}">
   <meta name="twitter:image" content="https://robmorris.me/og-image.png">
   <meta name="twitter:image:alt" content="Robert Morris. Data &amp; Business Analytics, Automation, Product Enablement, and Risk Management.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23252729'/%3E%3Ctext x='16' y='25' font-family='sans-serif' font-size='25' fill='%23a7c3b0' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
@@ -31,9 +31,11 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="page">
     <header class="hero">
+      <p class="location">{{LOCATION}}</p>
       <h1>{{NAME}}</h1>
       <p class="headline">{{HEADLINE}}</p>
       <p class="summary">{{SUMMARY}}</p>
+      <p class="summary">{{FOCUS}}</p>
       {{CONTACT}}
     </header>
     <main id="main-content" tabindex="-1">
@@ -44,13 +46,20 @@
       <section class="section" id="capabilities" aria-labelledby="capabilities-heading">
         <h2 id="capabilities-heading">Capabilities</h2>
         <div class="section-body education-list">
-          <p>{{CAPABILITY_HIGHLIGHT}}</p>
           <div class="capability-grid">{{CAPABILITIES}}</div>
         </div>
       </section>
       <section class="section" id="education" aria-labelledby="education-heading">
         <h2 id="education-heading">Education &amp; Leadership</h2>
         <div class="section-body education-list">{{EDUCATION}}{{LEADERSHIP}}</div>
+      </section>
+      <section class="section" id="beyond-banking" aria-labelledby="beyond-banking-heading">
+        <h2 id="beyond-banking-heading">Beyond Banking</h2>
+        <div class="section-body education-list">
+          <p>{{BEYOND_INTRO}}</p>
+          {{EXPLORATIONS}}
+          <p class="personal-note">{{BEYOND_PERSONAL}}</p>
+        </div>
       </section>
     </main>
     <footer class="section contact" id="contact" aria-labelledby="contact-heading">
